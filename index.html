@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundial de Futbol</title>
+</head>
+<body>
+    <!--Encabezado-->
+    <header>
+        <h1>Mundial 2026: México y Canadá</h1>
+    </header>
+    <!--contenido principal de la página-->
+    <main>
+        <section>
+            <!--Apartado sobre el mundial-->
+            <h2>Introducción al Mundial</h2>
+            <p>La Copa Mundial de la FIFA 2026™ será la XXIII edición de la máxima competición de fútbol, destacando por ser la primera celebrada en tres países: Canadá, México y Estados Unidos. Se jugará del 11 de junio al 19 de julio de 2026, con un formato ampliado récord de 48 selecciones y 104 partidos en total.</p>
+            <img src="./img/copa_mundial.png" alt="Copa Mundial de la FIFA 2026" width="100">
+        </section>
+        <section>
+            <!--Apartado sobre los curiosidades-->
+            <h2>Selecciones más ganadoras</h2>
+            <ol>
+                <li>Brasil (5 copas)</li>
+                <li>Alemania (4 copas)</li>
+                <li>Italia (4 copas)</li>
+                <li>Argentina (3 copas)</li>
+                <li>Francia (2 copas)</li>
+            </ol>
+        </section>
+        <section>
+            <!--Apartado sobre el paises anfitriones-->
+            <h2>Paises anfitriones y estadios</h2>
+            <ul>
+                <li>México</li>
+                <ul>
+                    <li>Estadio Azteca (Ciudad de México)</li>
+                    <li>Estadio BBVA (Monterrey)</li>
+                    <li>Estadio Akron (Guadalajara)</li>
+                </ul>
+                <li>Canadá</li>
+                <ul>
+                    <li>BC Place (Vancouver)</li>
+                    <li>Estadio BC Place (Vancouver)</li>
+                </ul>
+                <li>Estados Unidos</li>
+                <ul>
+                    <li>MetLife Stadium (New Jersey)</li>
+                    <li>Rose Bowl (California)</li>
+                    <li>AT&T Stadium (Texas)</li>
+                    <li>Mercedes-Benz Stadium (Georgia)</li>
+                    <li>Gillette Stadium (Massachusetts)</li>
+                    <li>Hard Rock Stadium (Miami)</li>
+                    <li>Lincoln Financial Field (Filadelfia)</li>
+                    <li>Sofi Stadium (Los Ángeles)</li>
+                    <li>Levi's Stadium (San Francisco)</li>
+                    <li>NRG Stadium (Houston)</li>
+                    <li>Arrowed Stadium (Kansas)</li>
+                    <li>Lumen Field Stadium (Seattle)</li>
+                </ul>
+            </ul>
+        </section>
+        <section>
+            <h2>Cronograma de la fase de grupos</h2>
+            <table border="2" cellspacing="0" cellpading="10" style="border-color: red;">
+                <thead>
+                    <!--Fila de los titulos-->
+                    <th>Fecha</th>
+                    <th>Hora</th>
+                    <th>Enfrentamiento</th>
+                    <th>Estadio</th>
+                    <th>Grupo</th>
+                </thead>
+                <!--Información de los partidos (tabla)-->
+                <tbody>
+                    <!--Información de un mismo partido-->
+                    <tr>
+                        <td rowspan="2">11 de Junio</td>
+                        <td>3:00 PM</td>
+                        <td>México vs Sudáfrica</td>
+                        <td>Estadio Azteca</td>
+                        <td rowspan="2">Grupo A</td>
+                    </tr>
+                    <tr>
+                        <td>8:00 PM</td>
+                        <td>Corea vs Denamarca</td>
+                        <td rowspan="2">Estadio Akron</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">12 de Junio</td>
+                        <td>3:00 PM</td>
+                        <td>Canadá vs Bosnia</td>
+                        <td>Grupo B</td>
+                    </tr>
+                    <tr>
+                        <td>9:00 PM</td>
+                        <td>USA  vs Paraguay</td>
+                        <td>Sofi Stadium</td>
+                        <td>Grupo D</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section>
+            <!--Formulario-->
+            <h2>Prediccion de ganador</h2>
+            <form action="#">
+                <div>
+                    <!--Campo de nombre-->
+                    <label for="name">Escribe tu nombre:</label>
+                    <input type="text" name="name" id="name">
+                </div>
+                <div>
+                    <!--Campo de correo-->
+                    <label for="mail">Escribe tu correo:</label>
+                    <input type="email" name="mail" id="mail">
+                </div>
+                <div>
+                    <!--Campo de predición-->
+                    <label for="ganador">¿Quien sera el ganador del próximo mundial?</label>
+                    <select name="ganador" id="ganador">
+                        <option value="Colombia">Colombia</option>
+                        <option value="Argentina">Argentina</option>
+                        <option value="Brasil">Brasil</option>
+                        <option value="Francia">Francia</option>
+                        <option value="Alemania">Alemania</option>
+                        <option value="España">España</option>
+                        <option value="Portugal">Portugal</option>
+                        <option value="Otro">Otro</option>
+                    </select>
+                </div>
+                <button type="submit" style="background-color: blue; border-radius: 10px; color:white">
+                    Enviar predicción
+                </button>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
